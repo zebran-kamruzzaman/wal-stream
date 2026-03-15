@@ -1,0 +1,29 @@
+# Binary
+wal-stream
+wal-stream.exe
+
+# State
+wal-stream.db
+wal-stream.db-shm
+wal-stream.db-wal
+
+# Output files
+*.jsonl
+
+# Go
+*.test
+*.out
+/vendor/
+
+# Build output
+/bin/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
